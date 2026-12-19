@@ -1,0 +1,16 @@
+product_id,product_name,category,cost_price,selling_price
+1,Wireless Mouse,Electronics,4500,7500
+2,Mechanical Keyboard,Electronics,18000,28000
+3,USB-C Charger,Electronics,7000,12000
+4,Power Bank 20000mAh,Electronics,14000,22000
+5,Bluetooth Speaker,Electronics,11000,18000
+6,Laptop Backpack,Accessories,9000,16000
+7,Smart Watch,Wearables,22000,35000
+8,Phone Stand,Accessories,2500,5000
+9,LED Desk Lamp,Home Office,6500,10500
+10,External SSD 500GB,Storage,30000,45000
+11,Webcam HD,Electronics,12000,19500
+12,Wireless Earbuds,Audio,16000,25000
+13,Notebook A5,Stationery,1200,2500
+14,Office Chair,Furniture,55000,85000
+15,Extension Box,Home Office,5000,8500
