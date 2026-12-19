@@ -1,2 +1,2 @@
 # DataProject
-A data comprising MySQL, Excel and Power Bi
+A data project comprising MySQL, Excel and Power Bi
